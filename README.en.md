@@ -14,6 +14,12 @@ This is a community project and is **not** built or endorsed by
 Manaflow. cmux Remote is an independent network client that talks to
 cmux exclusively over a documented JSON-RPC protocol.
 
+> [!WARNING]
+> **Works with cmux 0.65.x only. It does not work with cmux 2.0 or later.**
+> cmux 2.0.0 (2026-12-16) changed its socket path and control API, so the
+> relay cannot connect to it. To keep using cmux Remote, stay on cmux
+> 0.65.x on your Mac and decline cmux's update prompt for 2.0.
+
 ---
 
 ## What's new — v2.0.0
@@ -295,9 +301,9 @@ client that talks to cmux over a documented JSON-RPC schema.
 ### Mac (the relay)
 
 - macOS 13 Ventura or newer
-- A working [cmux](https://github.com/manaflow-ai/cmux) installation
-  with its Unix socket exposed (default
-  `~/.local/state/cmux/cmux.sock`)
+- A working [cmux](https://github.com/manaflow-ai/cmux) **0.65.x**
+  installation with its Unix socket exposed (default
+  `~/.local/state/cmux/cmux.sock`). cmux 2.0 or later is not supported.
 - Swift 5.10 toolchain (Xcode 15.3+) to build from source
 - Tailscale installed and signed in
 - A free TCP port for the relay (default `4399`)

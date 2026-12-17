@@ -13,6 +13,12 @@ cmux Remote는 Mac에서 돌아가는 cmux의 작업공간과 터미널을 iPhon
 이 프로젝트는 **Manaflow가 만들거나 공식 지원하는 결과물이 아닙니다.**
 cmux와 문서화된 JSON-RPC 프로토콜로만 통신하는 독립 네트워크 클라이언트.
 
+> [!WARNING]
+> **cmux 0.65.x 전용입니다. cmux 2.0 이상에서는 동작하지 않습니다.**
+> cmux 2.0.0(2026-12-16)은 소켓 경로와 제어 API가 바뀌어 relay가 cmux에
+> 연결하지 못합니다. cmux Remote를 계속 쓰려면 Mac의 cmux를 0.65.x로
+> 유지하고, cmux의 2.0 업데이트 안내는 수락하지 마세요.
+
 ---
 
 ## 이번 업데이트 — v2.0.0
@@ -265,8 +271,8 @@ cmux 소스 코드는 이 저장소에 포함되지 않습니다. 문서화된 J
 ### Mac (relay)
 
 - macOS 13 Ventura 이상
-- [cmux](https://github.com/manaflow-ai/cmux) 설치 + 소켓 노출
-  (기본 `~/.local/state/cmux/cmux.sock`)
+- [cmux](https://github.com/manaflow-ai/cmux) **0.65.x** 설치 + 소켓 노출
+  (기본 `~/.local/state/cmux/cmux.sock`). cmux 2.0 이상은 지원하지 않습니다.
 - Swift 5.10 툴체인 (Xcode 15.3+) — 소스에서 빌드용
 - Tailscale 로그인 상태
 - 비어있는 TCP 포트 (기본 `4399`)

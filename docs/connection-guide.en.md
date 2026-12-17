@@ -6,6 +6,12 @@
 > setup + troubleshooting walkthrough. Every command runs **on the Mac**.
 > Copy and paste them one line at a time, top to bottom.
 
+> [!WARNING]
+> **Works with cmux 0.65.x only. It does not work with cmux 2.0 or later.**
+> cmux 2.0.0 (2026-12-16) changed its socket path and control API, so the
+> relay cannot connect to it. To keep using cmux Remote, stay on cmux
+> 0.65.x on your Mac and decline cmux's update prompt for 2.0.
+
 cmux Remote has two parts:
 
 - **Mac**: `cmux-relay` (a small background service) runs next to cmux and
